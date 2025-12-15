@@ -1,3 +1,9 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root{
 
     /*color*/
@@ -42,4 +48,18 @@
     --text-md: 500 1rem/160% var(--font-family-text);
     --text-sm: 500 .87rem/160% var(--font-family-text);
     --text-xs: 500 .75rem/160% var(--font-family-text);
+}
+
+body{
+    h1{
+        font: var(--logo);
+        color: var(--pink);
+    }
+    h2{
+        font: var(--title-md);
+        color: var(--text-heading);
+    }
+    p{
+        font: var(--text-md);
+    }
 }
