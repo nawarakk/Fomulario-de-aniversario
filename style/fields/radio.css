@@ -1,0 +1,56 @@
+.radio-wrapper{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+    gap: 1rem;
+}
+
+.type{
+    display: flex;
+    background-color: var(--input-base);
+    border-radius: .75rem;
+    border: 1px solid var(--input-stroke);
+}
+
+.radio-inner{
+    display: flex;
+    gap: .5rem;
+    justify-content: center;
+    align-items: center;
+    padding: .10rem 1.7rem;
+    margin: 3px;
+    
+    
+    &:has(:checked) {
+        background-color: var(--shape-hover);
+        border-radius: .75rem;
+        
+    }
+    & input, & input:focus, & input:hover {
+        all: unset;
+        inset: 0;
+    }
+}
+
+.radio-img-1{
+    background: url(../../assets/icons/building-2.svg);
+    background-repeat: no-repeat;
+    width: 1rem;
+    height: 1rem;
+    position: static;
+
+    &:has(:checked) {
+        background: url(../../assets/icons/building-2-checked.svg);
+    }
+}
+
+.radio-img-2{
+    background: url(../../assets/icons/video.svg);
+    background-repeat: no-repeat;
+    width: 1rem;
+    height: 1rem;
+    position: static;
+
+    &:has(:checked){
+        background: url(../assets/icons/building-2-checked.svg);
+    }
+}

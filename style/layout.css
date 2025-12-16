@@ -3,17 +3,20 @@
     grid-template-columns: 32.79% 67.21%;
     overflow: hidden;
     gap: 1.25rem;
+    height: 100vh;
+
 }
 
 aside{
     background: url(../assets/Background.png);
-    background-position: 100%;
     background-size: 100%;
     background-repeat: no-repeat;
     padding: 2rem 2rem 34.5rem;
     border-radius: 1.5rem;
+    margin-left: auto;
+    
     img{
-        max-width: 45.85px;
+       max-width: 45.85px; 
     }
     p{
         color: var(--text-heading);
@@ -24,8 +27,16 @@ main{
     background-color: var(--shape-body);
     padding: 5rem 8.12rem;
     border-radius: 1.5rem;
+    max-width: 55rem;
+    height: 100vh;
+    overflow: auto;
 
     h2{
         padding-bottom: 2.5rem;
     }
+}
+
+.main-container {
+    max-width: 33rem;
+    margin-right: auto;
 }

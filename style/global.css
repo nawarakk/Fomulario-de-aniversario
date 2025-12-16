@@ -51,9 +51,12 @@
 }
 
 body{
+    background-color: var(--shape-background);
+
     h1{
         font: var(--logo);
         color: var(--pink);
+        padding-top: 1rem;
     }
     h2{
         font: var(--title-md);
@@ -62,4 +65,31 @@ body{
     p{
         font: var(--text-md);
     }
+
+    legend{
+        display: flex;
+        font: var(--title-sm);
+        color: var( --text-heading);
+        gap: .75rem;
+        margin-bottom: 1.5rem;
+    }
+
+    input{
+        width: 100%;
+    }
+    label{
+        font: var(--text-sm);
+        color: var(--text-body);
+    }
+
+    .grid{
+        display: grid;
+    }
+
+    .flex{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    
 }

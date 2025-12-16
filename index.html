@@ -23,9 +23,70 @@
             </header>
         </aside>
         <main>
-            <header>
-                <h2>Crie seu convite</h2>
-            </header>
+            <div class="main-container">
+                <header>
+                    <h2>Crie seu convite</h2>
+                </header>
+                <form method="post">
+                    <fieldset id="about">
+                        <legend>
+                            <img src="assets/icons/calendar.svg" alt="icone de calendario">
+                            Sobre o evento
+                        </legend>
+
+                        <div class="input-wrapper">
+                            <label for="title">Título</label>
+                            <input type="text" id="title" name="title" placeholder="Nome do evento" required>
+                            <div class="erro">
+                                <img src="assets/icons/circle-alert.svg" alt="circulo de alerta">
+                                <span>Error message</span>
+                            </div>
+                        </div>
+                        <div class="">
+                            <div class="radio-wrapper">
+                                <div class="input-wrapper">
+                                    <label for="start">Início</label>
+                                    <input type="datetime-local" id="start" name="start">
+                                </div>
+                                <div class="input-wrapper">
+                                    <label for="end">Fim</label>
+                                    <input type="datetime-local" id="end" name="end">
+                                </div>
+                            </div>
+                            <div class="radio-wrapper">
+                                <div class="input-wrapper">
+                                    <label>Tipo</label>
+                                    <div class="type">
+                                        <div class="radio-inner">
+                                            <input type="radio" name="type" id="in-person">
+                                            <span class="radio-img-1"></span>
+                                            <label for="in-person">Presencial</label>
+                                        </div>
+                                        <div class="radio-inner">
+                                          <input type="radio" name="type" id="online">
+                                          <span class="radio-img-2"></span>
+                                            <label for="online">Online</label>
+                                     </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="input-wrapper">
+                                 <label for="local">Local</label>
+                                    <input type="text" id="local" name="local" placeholder="Link ou endereço">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="description">Descrição</label>
+                            <textarea name="description" id="description" cols="64" rows="5" placeholder="Escreva sobre os detalhes do evento" required></textarea>
+                            <div class="erro">
+                                <img src="assets/icons/circle-alert.svg" alt="circulo de alerta">
+                                <span>Error message</span>
+                            </div>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
         </main>
     </div>
 </body>
