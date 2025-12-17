@@ -1,0 +1,26 @@
+#wrapper-buttons{
+   display: flex; 
+   gap: .75rem;
+   justify-content: center;
+}
+
+.inner-button{
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 6px solid var(--shape-button);
+    
+    
+    & input, & input:focus, & input:hover {
+        inset: 0;
+        appearance: unset;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+    &:has(:checked) {
+        outline: 2px solid var(--brand-light);
+        border-radius: 50%;
+        
+    }
+}

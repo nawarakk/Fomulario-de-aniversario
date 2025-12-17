@@ -12,3 +12,50 @@ label{
     padding-bottom: .75rem;
 }
 
+#custom{
+    margin-top: 3rem;
+}
+
+.color1 {
+    background: var(--brand-light);
+}
+
+.color2{
+    background: var(--navy);
+}
+
+.color3 {
+    background: var(--purple);
+}
+
+.color4 {
+    background: var(--fuschia);
+}
+
+.color5 {
+    background: var(--pink);
+}
+
+.color6 {
+    background: var(--danger);
+}
+
+.color7 {
+    background: var(--orange);
+}
+
+.color8 {
+    background: var(--yellow);
+}
+
+.color9 {
+    background: var(--lime);
+}
+
+.color10 {
+    background: var(--green);
+}
+
+.color11 {
+    background: var(--cyan);
+}
