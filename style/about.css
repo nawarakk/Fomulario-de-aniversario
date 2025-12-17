@@ -2,3 +2,10 @@
     display: grid;
     gap: 1rem;
 }
+
+#about{
+    label{
+        padding-top: 1rem;
+        padding-bottom: .75rem;
+    }
+}

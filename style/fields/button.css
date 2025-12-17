@@ -24,3 +24,10 @@
         
     }
 }
+
+.padding-label{
+    label{
+        padding-bottom: 1rem;
+        padding-top: 1.75rem;
+    }
+}

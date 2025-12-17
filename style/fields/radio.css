@@ -18,8 +18,7 @@
     align-items: center;
     padding: .10rem 1.7rem;
     margin: 3px;
-    
-    
+
     &:has(:checked) {
         background-color: var(--shape-hover);
         border-radius: .75rem;
@@ -52,5 +51,43 @@
 
     &:has(:checked){
         background: url(../assets/icons/building-2-checked.svg);
+    }
+}
+
+#theme{
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: .5rem;
+
+    label{ 
+        
+    }
+    .content-tag{
+        display: flex;
+        flex-direction: column;
+        width: 8.34rem;
+        height: 6.43rem;
+        background: var(--shape-button);
+        border-radius: .25rem;
+        outline: 2px solid var(--input-stroke);
+        padding: 4px;
+        text-align: center;
+        position: relative;
+        label{
+            padding-top: 8px;
+        }
+
+        & input, & input:focus, & input:hover {
+            position: absolute;
+            appearance: unset;
+            opacity: 0 ;
+        }
+
+        &:has(:checked){
+            outline: 2px solid var(--brand-light);
+        }
+    }
+
+    img{
+        width: 126px;
     }
 }

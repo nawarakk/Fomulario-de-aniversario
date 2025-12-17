@@ -71,7 +71,6 @@ body{
         font: var(--title-sm);
         color: var( --text-heading);
         gap: .75rem;
-        margin-bottom: 1.5rem;
     }
 
     input{
@@ -91,5 +90,7 @@ body{
         flex-wrap: wrap;
     }
 
-    
+    .grid{
+        display: grid;
+    }
 }
