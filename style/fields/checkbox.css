@@ -1,3 +1,55 @@
+#radio-wrapper{
+    margin-top: 1.75rem;
+}
 .inner-checkbox{
-    
+    display: flex;
+    gap: .75rem;
+    align-items: center;
+
+    .toogle{
+        font: var(--text-sm);
+        color: var(--text-heading);
+    }
+}
+
+#style {
+    label{
+       padding-bottom: .75rem;
+    }
+}
+
+#chk{
+    display: none;
+}
+
+.switch{
+    display: flex;
+    position: relative;
+    background: var(--input-base);
+    height: 2rem;
+    width: 4rem;    
+    border-radius: 2.5rem;
+    border: 1px solid var(--input-stroke);
+    align-items: center;
+    padding-left: .18rem;
+    padding-top: .75rem;
+    transition: all .5S ease-in-out;
+}
+
+.slider{
+    position: absolute;
+    background: var(--input-stroke);
+    border-radius: 50%;
+    width: 1.5rem;
+    height: 1.5rem;
+    transition: all .5s ease-in-out;
+}
+
+#chk:checked ~ .switch {
+    background: var(--brand-light);
+}
+
+#chk:checked ~ .switch .slider {
+    transform: translateX(30px);
+    background: var(--text-heading) ;
 }

@@ -73,9 +73,6 @@ body{
         gap: .75rem;
     }
 
-    input{
-        width: 100%;
-    }
     label{
         font: var(--text-sm);
         color: var(--text-body);

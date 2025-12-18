@@ -9,13 +9,14 @@ input, textarea{
 
     &:invalid {
         border: .125rem solid var(--danger);
+        
     }
 
     &[required] + .erro{
         display: flex;
         align-items: center;
         gap: .25rem;
-        font: var(--body-xs);
+        font: var(--text-xs);
         color: var(--danger);
         margin-top: .25rem;
     }
@@ -28,8 +29,12 @@ input:focus, textarea:focus, input[type="date"]:focus-within {
     outline: .10rem solid var(--brand-light);
 }
 
+input[type="text"] {
+    width: 100%;
+}
 input[type="datetime-local"] {
     text-transform: uppercase;
+    width: 100%;
     &::-webkit-calendar-picker-indicator {
         display: none;
     }
