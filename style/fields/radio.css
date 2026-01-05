@@ -18,6 +18,7 @@
     align-items: center;
     padding: .10rem 1.7rem;
     margin: 3px;
+    position: relative;
 
     &:has(:checked) {
         background-color: var(--shape-hover);
@@ -25,8 +26,10 @@
         
     }
     & input, & input:focus, & input:hover {
-        all: unset;
-        inset: 0;
+        position: absolute;
+        appearance: unset;
+        opacity: 0;
+       
     }
 }
 
@@ -58,9 +61,6 @@
     grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
     gap: .5rem;
 
-    label{ 
-        
-    }
     .content-tag{
         display: flex;
         flex-direction: column;
@@ -79,7 +79,7 @@
         & input, & input:focus, & input:hover {
             position: absolute;
             appearance: unset;
-            opacity: 0 ;
+            opacity: 0;
         }
 
         &:has(:checked){

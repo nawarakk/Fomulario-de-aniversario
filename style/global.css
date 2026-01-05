@@ -90,4 +90,9 @@ body{
     .grid{
         display: grid;
     }
+
+    .subtitle{
+        margin-top: 3rem;
+        margin-bottom: 1.5rem;
+    }
 }

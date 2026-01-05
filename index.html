@@ -86,7 +86,7 @@
                         </div>
                     </fieldset>
                     <fieldset id="custom">
-                        <legend>
+                        <legend class="subtitle">
                             <img src="assets/icons/paintbrush-vertical (1).svg" alt="">
                             Sobre o evento
                         </legend>
@@ -205,8 +205,49 @@
                                     </label>
                                     <span class="toogle">Escuro</span>
                                 </div>
-                                
-                           
+                            </div> 
+                            <div id="style">
+                                <label for="style">Foto de capa</label>
+                                <div id="droparea-wrapper">
+                                    <input type="file" id="wallpaper" name="wallpaper">
+                                    <img src="assets/icons/upload.svg" alt="icone de upload">
+                                    <span>Selecionar</span>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <legend class="subtitle">
+                        <img src="assets/icons/contact.svg" alt="icone de contato">
+                        Dados para contato
+                    </legend>
+                    <fieldset id="contact">   
+                        <div>
+                            <div id="full-name">
+                                <label for="full-name">Nome</label>
+                                <input type="text" id="name" name="name" placeholder="Nome completo" required>
+                                <div class="erro">
+                                    <img src="assets/icons/circle-alert.svg" alt="circulo de alerta">
+                                    <span>Error message</span>
+                                </div>
+                            </div>
+                            <div class="grid">
+                                <div id="email">
+                                    <label for="email">E-mail</label>
+                                    <input type="email" id="mail" name="mail" placeholder="exemplo@email.com" required>
+                                    <div class="erro">
+                                        <img src="assets/icons/circle-alert.svg" alt="circulo de alerta">
+                                        <span>Error message</span>
+                                    </div>
+                                </div>
+                                <div id="cel-number">
+                                    <label for="">Telefone</label>
+                                    <input type="tel" id="number" name="number" placeholder="(99) 99999-9999" required>
+                                    <div class="erro">
+                                        <img src="assets/icons/circle-alert.svg" alt="circulo de alerta">
+                                        <span>Error message</span>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </fieldset>
                 </form>

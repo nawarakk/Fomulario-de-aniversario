@@ -1,28 +1,31 @@
-input, textarea{
-    background: var(--input-base);
-    border: 1px solid var(--input-stroke);
-    border-radius: .5rem;
-    padding: .81rem 1rem;
-    font: var(--text-md);
-    color: var(--input-placeholder);
+
+#about, #contact{
+    input, textarea{
+        background: var(--input-base);
+        border: 1px solid var(--input-stroke);
+        border-radius: .5rem;
+        padding: .81rem 1rem;
+        font: var(--text-md);
+        color: var(--input-placeholder);
     
 
-    &:invalid {
-        border: .125rem solid var(--danger);
+        &:invalid {
+            border: .125rem solid var(--danger);
         
-    }
+        }
 
-    &[required] + .erro{
-        display: flex;
-        align-items: center;
-        gap: .25rem;
-        font: var(--text-xs);
-        color: var(--danger);
-        margin-top: .25rem;
-    }
+        &[required] + .erro{
+            display: flex;
+            align-items: center;
+            gap: .25rem;
+            font: var(--text-xs);
+            color: var(--danger);
+            margin-top: .25rem;
+        }
 
-    &:valid + .erro {
-        display: none;
+        &:valid + .erro {
+            display: none;
+        }
     }
 }
 input:focus, textarea:focus, input[type="date"]:focus-within {
@@ -45,3 +48,19 @@ input[type="radio"] {
     height: 100%;
 }
 
+#contact {
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--input-stroke) ;
+    legend{
+        padding-bottom: .5rem;
+    }
+
+    label {
+        margin-bottom: .75rem;
+        margin-top: 1rem;
+    }
+
+    .grid{
+        grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+    }
+}
