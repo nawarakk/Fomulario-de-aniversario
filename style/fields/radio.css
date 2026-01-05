@@ -9,6 +9,7 @@
     background-color: var(--input-base);
     border-radius: .75rem;
     border: 1px solid var(--input-stroke);
+    justify-content: space-around;
 }
 
 .radio-inner{
@@ -19,7 +20,7 @@
     padding: .10rem 1.7rem;
     margin: 3px;
     position: relative;
-
+    
     &:has(:checked) {
         background-color: var(--shape-hover);
         border-radius: .75rem;
