@@ -57,3 +57,7 @@ label{
 .color11 {
     background: var(--cyan);
 }
+
+.actions-wrapper{
+    margin-bottom: 3rem;
+}

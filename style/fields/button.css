@@ -31,3 +31,21 @@
         padding-top: 1.75rem;
     }
 }
+
+.actions-wrapper{
+    button {
+        all: unset;
+        font: var(--text-md);
+        color: var(--text-heading);
+        padding: .81rem 1.25rem;
+        border-radius: .5rem;
+        cursor: pointer;
+        background-color: var(--brand-dark);
+        margin-left: 22rem;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.75rem;
+    }
+}
