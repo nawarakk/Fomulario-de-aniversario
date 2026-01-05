@@ -53,3 +53,50 @@
     transform: translateX(30px);
     background: var(--text-heading) ;
 }
+
+#terms{
+    margin-top: 2.5rem;
+    padding-bottom: 3rem;;
+
+}
+.terms-wrapper{
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+
+    label{
+        font: var(--text-sm);
+    }
+
+    
+
+    & strong{
+        font-weight: 600;
+        color: var(--brand-light);
+        text-decoration-line: underline;
+    }
+
+    
+}
+
+.checkbox-wrapper{
+    position: relative;
+    & [type="checkbox"] {
+        all: unset;
+        position: absolute;
+        inset: 0;
+    }
+    .checkbox-image{
+        flex: 0 0 1.5rem;
+        height: 1.5rem;
+        background-image: url(../../assets/icons/checkbox-defalt.svg);
+        background-repeat: no-repeat;
+    }
+    &:hover{
+        cursor: pointer;
+    }
+    &:has(:checked) .checkbox-image {
+        background-image: url(../../assets/icons/checkbox-checked.svg);
+        background-repeat: no-repeat;
+    }
+}
