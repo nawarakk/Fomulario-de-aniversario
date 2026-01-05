@@ -9,8 +9,9 @@
 
 aside{
     background: url(../assets/Background.png);
-    background-size: 100%;
+    background-size: cover;
     background-repeat: no-repeat;
+    background-position: center;
     padding: 2rem 2rem 34.5rem;
     border-radius: 1.5rem;
     margin-left: auto;
